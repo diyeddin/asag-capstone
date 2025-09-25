@@ -1,0 +1,12 @@
+# Pinning versions to match a standard Colab environment
+tensorflow[and-cuda]
+keras
+tensorflow-text
+
+# Other necessary libraries
+streamlit
+sentence-transformers
+scikit-learn
+pandas
+numpy
+tensorflow-hub
